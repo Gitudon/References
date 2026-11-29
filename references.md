@@ -1066,6 +1066,8 @@
 
 [エンジニアリングマネージャの役割パターン６種 #マネジメント - Qiita](https://qiita.com/newta/items/64c9b93f8b000d68b0fe)
 
+[「あいつには関わりたくない」と思われていた2年間の話をする #ポエム - Qiita](https://qiita.com/kentawata/items/f1596bda2d07cdb2637d)
+
 
 
 ## Chrome

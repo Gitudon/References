@@ -288,6 +288,8 @@
 
 [2026年版 VS Code vs Cursor vs Windsurf — AIエディタ三つ巴、現場で使い比べた結論 #VSCode - Qiita](https://qiita.com/tapitapi_777/items/050bf8dad913005bfe5f)
 
+[いい生活の社内システムの内側 ～SaaSとAIでビジネスを推進する当社の未来像～｜株式会社いい生活 公式note](https://note.e-seikatsu.info/n/ne6d115da4174)
+
 
 
 ## Algorithm

@@ -1070,6 +1070,10 @@
 
 [「あいつには関わりたくない」と思われていた2年間の話をする #ポエム - Qiita](https://qiita.com/kentawata/items/f1596bda2d07cdb2637d)
 
+[いい生活 サマーインターン2026 開催レポート🚀｜株式会社いい生活 公式note](https://note.e-seikatsu.info/n/n5e617355aa0a)
+
+[エンジニアリングマネージャー(EM)とは｜仕事内容・年収・PMやテックリードとの違い | フリーランスエンジニアにより多くの選択肢を【フリコン】](https://freelance-concierge.jp/articles/detail/224/)
+
 
 
 ## Chrome

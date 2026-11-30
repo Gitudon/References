@@ -1074,6 +1074,10 @@
 
 [エンジニアリングマネージャー(EM)とは｜仕事内容・年収・PMやテックリードとの違い | フリーランスエンジニアにより多くの選択肢を【フリコン】](https://freelance-concierge.jp/articles/detail/224/)
 
+[結局のところ、エンジニアリングマネージャーとは何者なのか｜dora_e_m](https://note.com/dora_e_m/n/n396c0317e405)
+
+[テック企業の文化とエンジニア組織における文化の大切さ #ポエム - Qiita](https://qiita.com/yoshii0110/items/e858ed661548726e57f3)
+
 
 
 ## Chrome

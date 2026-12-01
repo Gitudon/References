@@ -1078,6 +1078,8 @@
 
 [テック企業の文化とエンジニア組織における文化の大切さ #ポエム - Qiita](https://qiita.com/yoshii0110/items/e858ed661548726e57f3)
 
+[ITアーキテクトとは？仕事内容や役割、資格、年収などを紹介](https://career.levtech.jp/guide/knowhow/article/437/)
+
 
 
 ## Chrome
@@ -7169,6 +7171,8 @@
 [WindowsとMacの間でファイル共有をする方法 | パソコン工房 NEXMAG](https://www.pc-koubou.jp/magazine/79644?srsltid=AfmBOoqCRLyUe2Mgcyz17pmB3NswVvZF58yYhxjkQ_kvj6obrEJYDPyQ)
 
 [DLLファイルとは - IT用語辞典 e-Words](https://e-words.jp/w/DLL%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB.html)
+
+[Windows 11のSnipping Toolでキャプチャした画像を自動的に保存しないようにする方法 - Q&A](https://faq.nec-lavie.jp/fa/qa/web/knowledge24117.html)
 
 
 

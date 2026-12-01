@@ -5080,6 +5080,8 @@
 
 [Pythonが「遅い」って、たぶんそういう意味じゃない #ポエム - Qiita](https://qiita.com/harupython/items/b36b572721766957cf1b)
 
+[約数を高速で列挙するコード(Python) #競技プログラミング - Qiita](https://qiita.com/LorseKudos/items/9eb560494862c8b4eb56)
+
 
 
 ## RaspberryPi

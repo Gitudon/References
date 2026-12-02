@@ -290,6 +290,8 @@
 
 [いい生活の社内システムの内側 ～SaaSとAIでビジネスを推進する当社の未来像～｜株式会社いい生活 公式note](https://note.e-seikatsu.info/n/ne6d115da4174)
 
+[Gemini API の File API を試す｜npaka](https://note.com/npaka/n/nb396d7470ad3)
+
 
 
 ## Algorithm

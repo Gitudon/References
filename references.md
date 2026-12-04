@@ -1904,6 +1904,8 @@
 
 [5分で絶対に分かるオブジェクトストレージ：5分で絶対に分かる（3/5 ページ） - ＠IT](https://atmarkit.itmedia.co.jp/ait/articles/1705/29/news014_3.html)
 
+[妖怪ウォッチの「カセット抜き増殖」から学ぶ分散システム（3）今、3DS の交換を作り直すなら #Python - Qiita](https://qiita.com/happiitsumo/items/c4762f4bfd8df358aa64)
+
 
 
 ## Data Science

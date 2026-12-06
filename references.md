@@ -5090,6 +5090,8 @@
 
 [約数を高速で列挙するコード(Python) #競技プログラミング - Qiita](https://qiita.com/LorseKudos/items/9eb560494862c8b4eb56)
 
+[Pythonで指数関数・対数関数を計算（exp, log, log10, log2） | note.nkmk.me](https://note.nkmk.me/python-math-exp-log/)
+
 
 
 ## RaspberryPi

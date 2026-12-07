@@ -7444,3 +7444,9 @@
 
 [嫌われるデザインの歴史](https://zenn.dev/blackmose/articles/de0170a13be930)
 
+[【テプラ共通】 テープを印刷する際に、1センチ程度の無地のラベルが出てくる。これはなぜか？不具合か？](https://faq.kingjim.co.jp/standardFaq/s/article/teprasr-spec0026?)
+
+[丸数字の出し方！パソコン・スマホ・テプラでの手順をご紹介 | 60爺の手習い](https://www.mizutan.com/wordpress/?p=33693)
+
+[テプラの基本的な使い方や活用術！初心者向け完全ガイド｜キングジム公式ストア - キングジム公式オンラインストア](https://kingjim.com/blogs/column/tepra_guide?srsltid=AY6E960FS8APybfKqMuQl7Gn73okfB2obQwweT1-vHIIGnz7thFzfsWz)
+

@@ -1082,6 +1082,8 @@
 
 [ITアーキテクトとは？仕事内容や役割、資格、年収などを紹介](https://career.levtech.jp/guide/knowhow/article/437/)
 
+[「成長と可能性」を楽しみ、体現する。生え抜きの総務部長が本音で語るメディアドゥ | 株式会社メディアドゥ](https://mediado.jp/medicome/organization/14200/)
+
 
 
 ## Chrome
@@ -5975,6 +5977,8 @@
 [Google で『保存したパスワードの一部がウェブ上で漏洩しました』と表示されたら？原因と対処法を解説｜情シスマン powered by USEN GATE 02](https://www.gate02.ne.jp/media/it/column_278/)
 
 [漏洩パスワード検知とは｜シス担のミカタ](https://kobesoft.co.jp/mikata/words/security/leaked-password-detection/)
+
+[セキュリティを「コスト」から「投資」へ。メディアドゥのセキュリティ担当者が描く、信頼とビジネスを加速させる取り組みの未来 | 株式会社メディアドゥ](https://mediado.jp/medicome/16044/)
 
 
 

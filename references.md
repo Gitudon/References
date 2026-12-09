@@ -5094,6 +5094,8 @@
 
 [Pythonで指数関数・対数関数を計算（exp, log, log10, log2） | note.nkmk.me](https://note.nkmk.me/python-math-exp-log/)
 
+[Pythonで分数を取り扱う話 #Python - Qiita](https://qiita.com/sakabe/items/0333f06cc6064a70cc93)
+
 
 
 ## RaspberryPi

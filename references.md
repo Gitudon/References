@@ -1084,6 +1084,10 @@
 
 [「成長と可能性」を楽しみ、体現する。生え抜きの総務部長が本音で語るメディアドゥ | 株式会社メディアドゥ](https://mediado.jp/medicome/organization/14200/)
 
+[ITアーキテクトとは？ 重要性や必要なスキル、類似ポジションとの違いや転職時に有利な資格などを解説 - エンジニアtype | 転職type](https://type.jp/et/feature/26718/)
+
+[リードエンジニアの仕事内容・年収・キャリアパスなどを解説 – ルートテック｜ビジネスライフとキャリアを応援する情報メディア](https://www.seraku.co.jp/tectec-note/industry/lead_engineer/)
+
 
 
 ## Chrome
@@ -7295,6 +7299,8 @@
 [PoC（Proof of Concept：概念実証）とは？意味・定義 | IT用語集 | NTT docomo Business Watch | NTTドコモビジネス 法人のお客さま](https://www.ntt.com/bizon/glossary/e-p/poc.html)
 
 [Hex値（Hexコード）とは - IT用語辞典 e-Words](https://e-words.jp/w/Hex%E5%80%A4.html)
+
+[「サインイン」と「サインオン」の違い｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典](https://wa3.i-3-i.info/diff461invson.html)
 
 
 

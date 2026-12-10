@@ -6168,6 +6168,8 @@
 
 [Qiitaの記事がSlackで展開されない理由 #Slack - Qiita](https://qiita.com/harunbu/items/491e7200137dbf9f5710)
 
+[Slack でリストを使う | Slack](https://slack.com/intl/ja-jp/help/articles/27452748828179-Slack-%E3%81%A7%E3%83%AA%E3%82%B9%E3%83%88%E3%82%92%E4%BD%BF%E3%81%86)
+
 
 
 ## SNS

@@ -1088,6 +1088,12 @@
 
 [リードエンジニアの仕事内容・年収・キャリアパスなどを解説 – ルートテック｜ビジネスライフとキャリアを応援する情報メディア](https://www.seraku.co.jp/tectec-note/industry/lead_engineer/)
 
+[リードエンジニアってどんな仕事？業務内容5つと必要なスキル3選紹介 – IT業界、エンジニア、就活生、第二新卒、転職者、20代向け情報サイト](https://www.acrovision.jp/career/career-post-2010/)
+
+[リードエンジニアの仕事って何？](https://zenn.dev/sun_asterisk/articles/d78f1555d05ce0)
+
+[ITアーキテクトとシステムエンジニア(SE)の違い【役割～スキル～仕事内容】 | コンサル転職＆ポストコンサル転職のAXIS Agent【公式】](https://www.axc.ne.jp/media/careertips/itasejob?date=202503260027)
+
 
 
 ## Chrome

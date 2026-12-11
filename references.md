@@ -656,6 +656,8 @@
 
 [printenv や env をデバッグで使うと .env の API キーも全部平文で出る：リダイレクト先は unset しても残る（実機確認） #AI - Qiita](https://qiita.com/supportapp3/items/2f089bff54561d42ed5f)
 
+[Gemini APIの料金はいくら？【2026年10月最新】無料枠の範囲と12月からの値上げをまとめて解説](https://lolipop.jp/ai/media/gemini-api-pricing/)
+
 
 
 ## Apps

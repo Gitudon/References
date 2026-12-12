@@ -2,13 +2,13 @@
 
 エンジニアとしてのスキルを磨くにあたって参考にしたサイトをまとめています。
 
-## 集計(2026年12月12日 18:11:06)
+## 集計(2026年12月12日 18:33:35)
 
 | トピック | 数 |
 | :--- | ---: |
 | Adb | 70 |
 | AI | 74 |
-| Algorithm | 36 |
+| Algorithm | 19 |
 | Android | 60 |
 | API | 81 |
 | Apps | 2 |
@@ -22,11 +22,12 @@
 | Blog | 6 |
 | Browser | 11 |
 | C | 18 |
-| Career | 82 |
+| Career | 81 |
 | Chrome | 39 |
 | Codes | 4 |
 | Coding | 11 |
 | Commands | 130 |
+| Competitive Programming | 41 |
 | Cookie | 8 |
 | C++ | 16 |
 | C# | 1 |
@@ -36,7 +37,7 @@
 | D | 1 |
 | DataBase | 91 |
 | Data Science | 5 |
-| Development Process | 9 |
+| Development Process | 10 |
 | Directly | 13 |
 | Discord | 29 |
 | Django | 4 |
@@ -92,7 +93,7 @@
 | PowerShell | 6 |
 | Protocol | 11 |
 | Proxy | 29 |
-| Python | 298 |
+| Python | 275 |
 | RaspberryPi | 21 |
 | React | 19 |
 | Regular Expression | 13 |
@@ -134,4 +135,4 @@
 | Yaml | 4 |
 | Zip | 6 |
 | Etc | 37 |
-| 合計 | 3482 |
+| 合計 | 3483 |

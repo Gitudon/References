@@ -888,6 +888,8 @@
 
 [ブラウザ自作入門の入門 ー 好きなプログラミング言語でシンプルなブラウザを作ろう！](https://zenn.dev/kaseken/articles/ffc0995c8d0a97)
 
+[ヒトでもわかるWebブラウザ自作入門 #実装 - Qiita](https://qiita.com/uint256_t/items/0eaaec80963c00b32185)
+
 
 
 ## C

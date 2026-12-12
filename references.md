@@ -298,21 +298,11 @@
 
 [いもす法 - いもす研 (imos laboratory)](https://imoz.jp/algorithms/imos_method.html)
 
-[グラフのサイクル検出 (閉路検出) by DFS - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2023/05/20/200517)
-
 [連結グラフ　判定アルゴリズム - inninzityouのブログ](https://kisaragi.hatenablog.jp/entry/2018/03/07/105850)
 
 [DFS (深さ優先探索) 超入門！ 〜 グラフ・アルゴリズムの世界への入口 〜【後編】 #AtCoder - Qiita](https://qiita.com/drken/items/a803d4fc4a727e02f7ba)
 
 [4-3. バブルソート（単純交換法） | Python講座](https://www.kaijo-academy.jp/joho/py43.html)
-
-[累積和をPythonで学ぶ #AtCoder - Qiita](https://qiita.com/yuta0003/items/62dd291795f16a81fb38)
-
-[累積和を何も考えずに書けるようにする！ #AtCoder - Qiita](https://qiita.com/drken/items/56a6b68edef8fc605821#fn1)
-
-[Atcoderで累積和が出てきたのでこれを機にちょっと勉強する #Python - Qiita](https://qiita.com/tttol777/items/2f3c89e1921eab83f72c)
-
-[小数点以下を切り上げる場合の商を求める方法【競技プログラミング】 #競技プログラミング - Qiita](https://qiita.com/penpenpen/items/7692545adedfb9407ec9)
 
 [【探索 chapter2】2分探索法](https://qiita.com/__800/items/8d9c6331377b68a8d070)
 
@@ -322,47 +312,23 @@
 
 [judge.u-aizu.ac.jp/onlinejudge/commentary.jsp?id=ALDS1_2_A&pattern=post&type=general&filter=Algorithm](https://judge.u-aizu.ac.jp/onlinejudge/commentary.jsp?id=ALDS1_2_A&pattern=post&type=general&filter=Algorithm)
 
-[二分探索アルゴリズムを一般化 〜 めぐる式二分探索法のススメ 〜 #競技プログラミング - Qiita](https://qiita.com/drken/items/97e37dd6143e33a64c8c)
-
-[茶色コーダーがABCを初めてキャンセルして感じたこと #AtCoder - Qiita](https://qiita.com/TrueRyoB/items/121771e61c0472ceff4c)
-
-[AtCoder ABC 432 C - Candy Tribulation (1Q, 茶色, 350 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2025/11/16/160322)
-
-[AtCoder ABC 301 C - AtCoder Cards (3Q, 灰色, 300 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2023/05/14/001500)
-
 [Introduction to MinHash | speed blog](https://speed1313.github.io/posts/minhash/)
 
 [MinHashによる高速な類似検索 - Preferred Networks Tech Blog](https://tech.preferred.jp/ja/blog/minhash/)
 
 [2つの期間が重なり合うかどうかを判定する。 - こせきの技術日記](https://koseki.hatenablog.com/entry/20111021/range)
 
-[高校生向け情報オリンピック教育の地域格差に挑んだ話 〜 AtCoder 水色になれる方法も公開！ 〜 #競技プログラミング - Qiita](https://qiita.com/drken/items/c853184ad95b9e9fd45d)
-
-[AtCoder で伸び悩んでいる人々を見て思うところ (2025/12) - えびちゃんの日記](https://rsk0315.hatenablog.com/entry/2025/12/21/190805)
-
-[累積和を何も考えずに書けるようにする！ #AtCoder - Qiita](https://qiita.com/drken/items/56a6b68edef8fc605821)
-
-[動的計画法超入門！ Educational DP Contest の A ～ E 問題の解説と類題集 #競技プログラミング - Qiita](https://qiita.com/drken/items/dc53c683d6de8aeacf5a)
-
-[AtCoder ABC 193 C - Unexpressed (3Q, 灰色, 300 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2021/03/02/140000)
-
 [TimSort ~JavaやPythonに標準実装されている洗練されたソート法~ について勉強してみた（その１） #ソートアルゴリズム - Qiita](https://qiita.com/tomocat/items/7905ec4370c852f8d19d)
 
 [スターリンソートをGPUで爆速にする。 #CUDA - Qiita](https://qiita.com/tommyecguitar/items/26c49fa11dec3990ea88)
 
-[スライド最大（最小）値・ヒストグラム内最大長方形問題を俯瞰する #競技プログラミング - Qiita](https://qiita.com/kuuso1/items/318d42cd089a49eeb332)
-
 [半開区間の魅力 〜プログラミングでのスマートな区間の扱い方〜 #初心者 - Qiita](https://qiita.com/_ken_/items/25cede552e3e325b9ef1)
-
-[競技プログラミングでも使用するアルゴリズム・データ構造の紹介「累積和」編 | DXOスタッフブログ](https://dxo.co.jp/blog-archives/archives/10913)
 
 [プログラミングにおける「半開区間」 - あったこといろいろ](https://yazaten.hatenablog.com/entry/2017/05/19/200000)
 
 [なぜ区間は\[closed, open)での半開区間で表現すべきか？ #プログラミング - Qiita](https://qiita.com/aosho235/items/c3fcdad22c2c059b7741)
 
 [なぜ累積和では半開区間を使うと良いのか考えてみた](https://zenn.dev/robertcal/articles/half-open-interval)
-
-[【競プロからの学び】最も近い値を探す→bsearchが高速 #Ruby - Qiita](https://qiita.com/matsu1226/items/d264acb2229f8457d642)
 
 [画像やPDFの表抽出で文字順が崩れる縦書きヘッダーをソート比較で特定する方法 – 株式会社ルーター](https://rooter.jp/web-crawling/vertical-text-header/)
 
@@ -630,8 +596,6 @@
 
 [[地獄] OpenAI APIが不正使用された件 #Python - Qiita](https://qiita.com/ShigemoriMasato/items/8d4c09a40235440d8c77)
 
-[AtCoder Problems を支える技術 (2019年版) - 宇宙ツイッタラーXの憂鬱](https://kenkoooo.hatenablog.com/entry/2019/12/01/011525)
-
 [YouTube Data API v3 コマンドとエンドポイントまとめ｜やかん](https://note.com/novel_donkey2172/n/n332ecd997e83)
 
 [【2025年最新】X API v2完全攻略！無料プランから始める自動ツイート収集Python実装ガイド｜ユニコ🦄 AIエージェント開発の人](https://unikoukokun.jp/n/nb1fc514cec3a)
@@ -657,6 +621,8 @@
 [printenv や env をデバッグで使うと .env の API キーも全部平文で出る：リダイレクト先は unset しても残る（実機確認） #AI - Qiita](https://qiita.com/supportapp3/items/2f089bff54561d42ed5f)
 
 [Gemini APIの料金はいくら？【2026年10月最新】無料枠の範囲と12月からの値上げをまとめて解説](https://lolipop.jp/ai/media/gemini-api-pricing/)
+
+[第1回 YouTube Data APIを用いて指定したYoutubeチャンネルの新着動画一覧を取得する #Python - Qiita](https://qiita.com/Shuto050505/items/18e2e63e0046de5c50fd)
 
 
 
@@ -1041,8 +1007,6 @@
 [新卒エンジニアがコードレビューと設計でぶつかった壁と、その乗り越え方 - Speee DEVELOPER BLOG](https://tech.speee.jp/entry/25-engineer-code-review-and-design)
 
 [【卒業ブログ】とあるアルバイト生の2年の軌跡 – 株式会社ルーター](https://rooter.jp/rooter/okahara-graduation/)
-
-[なぜ私はAtCoderが全くできないのか #プログラミング - Qiita](https://qiita.com/Shiro_Shihi/items/31b9e50abda41e4c2b71)
 
 [経理からエンジニアへの転職 – 株式会社ルーター](https://rooter.jp/rooter/change-from-accounting-to-engineering/)
 
@@ -1481,6 +1445,92 @@
 [lsとかをMB単位やGB単位で出す - yasuhisa's blog](https://www.yasuhisay.info/entry/20111227/1324995348)
 
 [whoとwについて #Linux - Qiita](https://qiita.com/pyon_kiti_jp/items/984ec8c975dd2382ec8f)
+
+
+
+## Competitive Programming
+
+[Build Stairs [AtCoder Beginner Contest 136 C] - はまやんはまやんはまやん](https://blog.hamayanhamayan.com/entry/2019/08/07/204311)
+
+[競プロの基本事項確認~累積和といもす法~ #Python - Qiita](https://qiita.com/DaikiSuyama/items/67547e14b47cd6360252)
+
+[AtCoderの提出コードをGitHubにアップするツールを作りました](https://zenn.dev/kult/articles/344c3af062f593)
+
+[いつまで誤差で消耗しているの？ #AtCoder - Qiita](https://qiita.com/takepan/items/8723eb7b16f99af61fb2)
+
+[AtCoderのPythonで使える外部ライブラリの調査 #競技プログラミング - Qiita](https://qiita.com/afoil/items/83507eb4d07abf117bb2)
+
+[atcoderでよく使う手法python版 #Python - Qiita](https://qiita.com/chun1182/items/ddf2b6cba932b2bb0d4e)
+
+[[Python] 競技プログラミングで再帰関数を書くときはsys.setrecursionlimitで最大再帰数を上げる #Python3 - Qiita](https://qiita.com/aki3061/items/9bbb88db07db3c8f9fb5)
+
+[PythonでABC343を解いてみたよ。(A～F問題) #AtCoder - Qiita](https://qiita.com/hyouchun/items/bc3aa4a9ce530a58b57a)
+
+[[競プロ用]ランレングス圧縮まとめ #Python - Qiita](https://qiita.com/Kept1994/items/e9179d1dd7c6455d6883)
+
+[FizzBuzz問題 #Python - Qiita](https://qiita.com/Pitts7/items/6b03f22d46fe84ee0aa1)
+
+[【Python】AtCoderの言語アップデートでの変更点をまとめてみたよ。 #Python - Qiita](https://qiita.com/hyouchun/items/8a830952315666576c3d)
+
+[[競プロ python] ふんわりと理解！SortedListの仕組み](https://zenn.dev/pokeshun/articles/f5362825e512cf)
+
+[【競プロ】PythonとPyPyの速度比較 #Python3 - Qiita](https://qiita.com/y-oksaku/items/f0c5c4681bc30dddf7f4)
+
+[【AtCoder】Pythonで競プロをするときの注意点まとめ【競技プログラミング】 #Pypy - Qiita](https://qiita.com/kemuniku/items/1f1537e1df2ac8180d9b)
+
+[【競プロAtcoder】PyPyで再帰関数を用いたときにTLE/MLE/REが出てしまう時の対処法 #Python - Qiita](https://qiita.com/garudakai/items/ed41bbaca324d1ee28fe)
+
+[約数を高速で列挙するコード(Python) #競技プログラミング - Qiita](https://qiita.com/LorseKudos/items/9eb560494862c8b4eb56)
+
+[【DSU編】AtCoder Library 解読 〜Pythonでの実装まで〜 #競技プログラミング - Qiita](https://qiita.com/AkariLuminous/items/93b8f13e0d33da4ac331)
+
+[Python3で競技プログラミングする時に知っておきたいtips（入力編） #AtCoder - Qiita](https://qiita.com/kyuna/items/8ee8916c2f4e36321a1c)
+
+[Pythonで競技プログラミング -ライブラリ編- #AtCoder - Qiita](https://qiita.com/Kentaro_okumura/items/5b95b767a2e691cd5482)
+
+[競技プログラミングでも使用するアルゴリズム・データ構造の紹介「累積和」編 | DXOスタッフブログ](https://dxo.co.jp/blog-archives/archives/10913)
+
+[スライド最大（最小）値・ヒストグラム内最大長方形問題を俯瞰する #競技プログラミング - Qiita](https://qiita.com/kuuso1/items/318d42cd089a49eeb332)
+
+[高校生向け情報オリンピック教育の地域格差に挑んだ話 〜 AtCoder 水色になれる方法も公開！ 〜 #競技プログラミング - Qiita](https://qiita.com/drken/items/c853184ad95b9e9fd45d)
+
+[AtCoder で伸び悩んでいる人々を見て思うところ (2025/12) - えびちゃんの日記](https://rsk0315.hatenablog.com/entry/2025/12/21/190805)
+
+[累積和を何も考えずに書けるようにする！ #AtCoder - Qiita](https://qiita.com/drken/items/56a6b68edef8fc605821)
+
+[動的計画法超入門！ Educational DP Contest の A ～ E 問題の解説と類題集 #競技プログラミング - Qiita](https://qiita.com/drken/items/dc53c683d6de8aeacf5a)
+
+[AtCoder ABC 193 C - Unexpressed (3Q, 灰色, 300 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2021/03/02/140000)
+
+[累積和をPythonで学ぶ #AtCoder - Qiita](https://qiita.com/yuta0003/items/62dd291795f16a81fb38)
+
+[累積和を何も考えずに書けるようにする！ #AtCoder - Qiita](https://qiita.com/drken/items/56a6b68edef8fc605821#fn1)
+
+[Atcoderで累積和が出てきたのでこれを機にちょっと勉強する #Python - Qiita](https://qiita.com/tttol777/items/2f3c89e1921eab83f72c)
+
+[小数点以下を切り上げる場合の商を求める方法【競技プログラミング】 #競技プログラミング - Qiita](https://qiita.com/penpenpen/items/7692545adedfb9407ec9)
+
+[二分探索アルゴリズムを一般化 〜 めぐる式二分探索法のススメ 〜 #競技プログラミング - Qiita](https://qiita.com/drken/items/97e37dd6143e33a64c8c)
+
+[茶色コーダーがABCを初めてキャンセルして感じたこと #AtCoder - Qiita](https://qiita.com/TrueRyoB/items/121771e61c0472ceff4c)
+
+[AtCoder ABC 432 C - Candy Tribulation (1Q, 茶色, 350 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2025/11/16/160322)
+
+[AtCoder ABC 301 C - AtCoder Cards (3Q, 灰色, 300 点) - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2023/05/14/001500)
+
+[グラフのサイクル検出 (閉路検出) by DFS - けんちょんの競プロ精進記録](https://drken1215.hatenablog.com/entry/2023/05/20/200517)
+
+[【競プロからの学び】最も近い値を探す→bsearchが高速 #Ruby - Qiita](https://qiita.com/matsu1226/items/d264acb2229f8457d642)
+
+[[AtCoder]提出されたコードをコマンドライン上から保存するツールを開発した話](https://qiita.com/moffy/items/f194d6d9503acec1d95f)
+
+[【Python3】AtCoder Beginner Contest 090 問題B #Python3 - Qiita](https://qiita.com/polarbear08/items/8823847bdce97f3d0332)
+
+[AtCoderでPythonとPyPyの速度を比較してみた #Python3 - Qiita](https://qiita.com/nabata/items/661c2553075638d90bb8)
+
+[AtCoder Problems を支える技術 (2019年版) - 宇宙ツイッタラーXの憂鬱](https://kenkoooo.hatenablog.com/entry/2019/12/01/011525)
+
+[なぜ私はAtCoderが全くできないのか #プログラミング - Qiita](https://qiita.com/Shiro_Shihi/items/31b9e50abda41e4c2b71)
 
 
 
@@ -1957,6 +2007,8 @@
 [大規模システムの開発方法/手法/工程/手順や進め方/やり方/流れ｜株式会社ripla](https://note.com/ripla_business/n/nb0c8a25095ae)
 
 [パソコン業務の時短テクニック-作業効率を改善する【総集編】 | パソコン教室なら「パソコン市民講座」](https://www.pc4353.net/column/pc-operational-efficiency/)
+
+[オブジェクト指向プログラミングとは #Python - Qiita](https://qiita.com/Arata0608/items/4ae829ef632735e0ac26)
 
 
 
@@ -4540,8 +4592,6 @@
 
 [【Pandas DataFrame】インデックスの変更・振り直し・削除 [rename, reset_index]](https://takilog.com/pandas-dataframe-index-rename-reset/)
 
-[[AtCoder]提出されたコードをコマンドライン上から保存するツールを開発した話](https://qiita.com/moffy/items/f194d6d9503acec1d95f)
-
 [JSONとdict型の相互変換(Python)](https://qiita.com/Mijinko/items/d37d069e5a7485a72b11)
 
 [Python で終了時に必ず何か実行したい #Python3 - Qiita](https://qiita.com/qualitia_cdev/items/f536002791671c6238e3)
@@ -4634,12 +4684,6 @@
 
 [レインボーテーブルを実装してみた - CTFと共に生きる](https://falconctf.hatenablog.com/entry/2019/10/11/082235)
 
-[競プロの基本事項確認~累積和といもす法~ #Python - Qiita](https://qiita.com/DaikiSuyama/items/67547e14b47cd6360252)
-
-[AtCoderの提出コードをGitHubにアップするツールを作りました](https://zenn.dev/kult/articles/344c3af062f593)
-
-[Pythonで競技プログラミング -ライブラリ編- #AtCoder - Qiita](https://qiita.com/Kentaro_okumura/items/5b95b767a2e691cd5482)
-
 [Pythonのremove関数の使い方を現役エンジニアが解説【初心者向け】 | TechAcademyマガジン](https://magazine.techacademy.jp/magazine/24319)
 
 [Pythonでリスト（配列）の要素を削除するclear, pop, remove, del | note.nkmk.me](https://note.nkmk.me/python-list-clear-pop-remove-del/)
@@ -4649,8 +4693,6 @@
 [Pythonで分数を取り扱う話 #Python - Qiita](https://qiita.com/sakabe/items/0333f06cc6064a70cc93)
 
 [Pythonで階乗、順列・組み合わせを計算、生成 | note.nkmk.me](https://note.nkmk.me/python-math-factorial-permutations-combinations/)
-
-[第1回 YouTube Data APIを用いて指定したYoutubeチャンネルの新着動画一覧を取得する #Python - Qiita](https://qiita.com/Shuto050505/items/18e2e63e0046de5c50fd)
 
 [Pythonでメール(gmail)を送信できない場合の解決法 | goccaの進捗記録](https://www.gocca.work/python-mailerror/)
 
@@ -4668,17 +4710,7 @@
 
 [Python, set型で集合演算（和集合、積集合や部分集合の判定など） | note.nkmk.me](https://note.nkmk.me/python-set/)
 
-[いつまで誤差で消耗しているの？ #AtCoder - Qiita](https://qiita.com/takepan/items/8723eb7b16f99af61fb2)
-
-[AtCoderのPythonで使える外部ライブラリの調査 #競技プログラミング - Qiita](https://qiita.com/afoil/items/83507eb4d07abf117bb2)
-
-[atcoderでよく使う手法python版 #Python - Qiita](https://qiita.com/chun1182/items/ddf2b6cba932b2bb0d4e)
-
-[[Python] 競技プログラミングで再帰関数を書くときはsys.setrecursionlimitで最大再帰数を上げる #Python3 - Qiita](https://qiita.com/aki3061/items/9bbb88db07db3c8f9fb5)
-
 [Pythonライブラリ sys #Python - Qiita](https://qiita.com/jp0003menegi/items/fbf407af7d294c09481a)
-
-[Python3で競技プログラミングする時に知っておきたいtips（入力編） #AtCoder - Qiita](https://qiita.com/kyuna/items/8ee8916c2f4e36321a1c)
 
 [Pythonの連想配列（辞書型）完全ガイド｜基本操作から応用まで徹底解説│Pythonプログラミングの世界](https://www.python.digibeatrix.com/archives/888)
 
@@ -4698,8 +4730,6 @@
 
 [Androidのスクリーンショット＆スクロールを自動化 #Python - Qiita](https://qiita.com/fumitonakajiii/items/477dc04a5d31b74636db)
 
-[オブジェクト指向プログラミングとは #Python - Qiita](https://qiita.com/Arata0608/items/4ae829ef632735e0ac26)
-
 [pip installのバージョン指定方法](https://zenn.dev/wtkn25/articles/python-pip-install-version)
 
 [PythonのLiteral型について調べてみた（PEP586） #Python3 - Qiita](https://qiita.com/simonritchie/items/04832ab86c962b3e51cd)
@@ -4712,17 +4742,11 @@
 
 [PythonでJSON 読み込み #Python3 - Qiita](https://qiita.com/soiSource/items/53990fca06fb9ba1d8a7)
 
-[PythonでABC343を解いてみたよ。(A～F問題) #AtCoder - Qiita](https://qiita.com/hyouchun/items/bc3aa4a9ce530a58b57a)
-
 [Python3の整数int型に最大値はない（上限なし） | note.nkmk.me](https://note.nkmk.me/python-int-max-value/)
 
 [Pythonで10進数→N進数変換とN進数→10進数変換 #Python3 - Qiita](https://qiita.com/juchilian/items/3bc082c96fcf6524f0ef)
 
 [テンソル積を理解する（numpy.tensordot） #Python - Qiita](https://qiita.com/nyandora/items/0fac6e307edc16c3cb91)
-
-[[競プロ用]ランレングス圧縮まとめ #Python - Qiita](https://qiita.com/Kept1994/items/e9179d1dd7c6455d6883)
-
-[FizzBuzz問題 #Python - Qiita](https://qiita.com/Pitts7/items/6b03f22d46fe84ee0aa1)
 
 [PythonのURL結合にはos.path.joinではなくurlparse.urljoinを使う #urllib - Qiita](https://qiita.com/___fff_/items/577b494e1725e5173be5)
 
@@ -4754,8 +4778,6 @@
 
 [most recent call last | 朝礼のネタ！　何かない？　日々の話題](https://ameblo.jp/yumop/entry-12753850648.html)
 
-[【Python3】AtCoder Beginner Contest 090 問題B #Python3 - Qiita](https://qiita.com/polarbear08/items/8823847bdce97f3d0332)
-
 [Pythonで回文数かどうかの判定をするアルゴリズムをwhile文で実装する | Pythonの森](https://pymori.xyz/tmhnbtbhpv/)
 
 [【Python】回文数(Palindrome Number)](https://zenn.dev/daichi09167/articles/b22b67578b7f63)
@@ -4778,11 +4800,7 @@
 
 [【asyncmy】PythonでMySQL（MariaDB）に接続する | ジコログ](https://self-development.info/%E3%80%90asyncmy%E3%80%91python%E3%81%A7mysql%EF%BC%88mariadb%EF%BC%89%E3%81%AB%E6%8E%A5%E7%B6%9A%E3%81%99%E3%82%8B/)
 
-[【Python】AtCoderの言語アップデートでの変更点をまとめてみたよ。 #Python - Qiita](https://qiita.com/hyouchun/items/8a830952315666576c3d)
-
 [【Python】自由自在にソートしよう！ #初心者 - Qiita](https://qiita.com/_ken_/items/b8a1bd37750781227bb7)
-
-[[競プロ python] ふんわりと理解！SortedListの仕組み](https://zenn.dev/pokeshun/articles/f5362825e512cf)
 
 [【簡単】QRコードの作成と読み取り in Python #OpenCV - Qiita](https://qiita.com/PoodleMaster/items/0afbce4be7e442e75be6)
 
@@ -4854,8 +4872,6 @@
 
 [pythonでgraphを扱うライブラリnetworkxを使う(その2:チュートリアル) #Python - Qiita](https://qiita.com/iwankoTG/items/40d77ebf854cf28a6c05)
 
-[【DSU編】AtCoder Library 解読 〜Pythonでの実装まで〜 #競技プログラミング - Qiita](https://qiita.com/AkariLuminous/items/93b8f13e0d33da4ac331)
-
 [基本的なグラフアルゴリズムの解説とPython実装【グラフ入門】](https://zenn.dev/syuya2036/articles/6e77df7083fc4f)
 
 [【Python】Python「デフォルト引数 × 可変オブジェクト」の罠 #Python - Qiita](https://qiita.com/nozomi2025/items/6ad11943fc222012f993)
@@ -4868,15 +4884,9 @@
 
 [しくみ.py とは？ #Python - Qiita](https://qiita.com/hashimoto-kei/items/beedc437a9d76fec5f92)
 
-[【競プロ】PythonとPyPyの速度比較 #Python3 - Qiita](https://qiita.com/y-oksaku/items/f0c5c4681bc30dddf7f4)
-
 [PyPyの基礎知識まとめ その1 #Python - Qiita](https://qiita.com/ta_ta_ta_miya/items/33253e9bcbb7034f088d)
 
 [CPythonとPyPyの比較 - あるぱかのブログ](https://pakaaaaaaaaaa.hatenablog.com/entry/2024/02/19/220130)
-
-[【AtCoder】Pythonで競プロをするときの注意点まとめ【競技プログラミング】 #Pypy - Qiita](https://qiita.com/kemuniku/items/1f1537e1df2ac8180d9b)
-
-[【競プロAtcoder】PyPyで再帰関数を用いたときにTLE/MLE/REが出てしまう時の対処法 #Python - Qiita](https://qiita.com/garudakai/items/ed41bbaca324d1ee28fe)
 
 [pypyで高速化したらメモリリークしたお話 - nyatla@hatena blog](https://nyatla.hatenadiary.jp/entry/20191121/1574338166)
 
@@ -5004,8 +5014,6 @@
 
 [PyPyとPythonの違いをわかりやすく解説 – trends](https://trends.codecamp.jp/blogs/media/difference-word160)
 
-[AtCoderでPythonとPyPyの速度を比較してみた #Python3 - Qiita](https://qiita.com/nabata/items/661c2553075638d90bb8)
-
 [secrets.randbelowをrandintのように使いたい #Python - Qiita](https://qiita.com/recuraki/items/4a1042edd8a6d93ed4e8)
 
 [素数ライブラリ(sieve)の使い方 （＋1億以下の素数の和計算パフォーマンス） #Python - Qiita](https://qiita.com/zaq9/items/c5031649f4cd5fa247cb)
@@ -5103,8 +5111,6 @@
 [Python3でpip install uuidしてはいけない件 #error - Qiita](https://qiita.com/shimajiri/items/464275c5027ab09bc330)
 
 [Pythonが「遅い」って、たぶんそういう意味じゃない #ポエム - Qiita](https://qiita.com/harupython/items/b36b572721766957cf1b)
-
-[約数を高速で列挙するコード(Python) #競技プログラミング - Qiita](https://qiita.com/LorseKudos/items/9eb560494862c8b4eb56)
 
 [Pythonで指数関数・対数関数を計算（exp, log, log10, log2） | note.nkmk.me](https://note.nkmk.me/python-math-exp-log/)
 

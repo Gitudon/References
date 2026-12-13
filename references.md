@@ -2924,6 +2924,8 @@
 
 [gitコミットログにマークダウンを書く](https://zenn.dev/moozaru/articles/89f85ef4fd3b64)
 
+[GitHubのLabelについて](https://zenn.dev/posita33/articles/github_about_label)
+
 
 
 ## Go
@@ -4179,6 +4181,12 @@
 [LAST_INSERT_ID()はauto_incrementedでなくてもいいしINSERTじゃなくてもいい #MySQL - Qiita](https://qiita.com/yugo-yamamoto/items/cd48b556928f0b8e9921)
 
 [MySQLでユニークキーや外部キーを確認する #Rails - Qiita](https://qiita.com/expajp/items/81a8773b49472925fe06)
+
+[MySQLで重複する行を削除する #MySQL - Qiita](https://qiita.com/aosho235/items/d748dcb6386d8ce75604)
+
+[[MySQL]権限の確認と付与 #MySQL - Qiita](https://qiita.com/shuntaro_tamura/items/2fb114b8c5d1384648aa)
+
+[MySQLコマンドの履歴を消す #MySQL - Qiita](https://qiita.com/saicologic/items/97991e198266ecc99c99)
 
 
 

@@ -6134,6 +6134,10 @@
 
 [シェルスクリプトの [ ] と [[ ]] の違いを歴史的に解説 〜 言語設計者の気持ちになって理解しよう #Bash - Qiita](https://qiita.com/ko1nksm/items/c60a81165b6215fdac26)
 
+[/bin/sh と /bin/bash の違い - 双六工場日誌](https://sechiro.hatenablog.com/entry/20120806/1344267619)
+
+[shebang とは #初心者 - Qiita](https://qiita.com/miyuki_samitani/items/59b1f1cb6468f42f9799)
+
 
 
 ## Slack

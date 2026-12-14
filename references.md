@@ -3296,6 +3296,8 @@
 
 [iOSの不正な変更 - Apple サポート (日本)](https://support.apple.com/ja-jp/guide/iphone/iph9385bb26a/ios)
 
+[脱獄後のフォルダについて | テクおぼえがき](https://el-camino-real.com/tech/2019/05/?p=147)
+
 
 
 ## Java

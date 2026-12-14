@@ -7100,6 +7100,8 @@
 
 [VSCodeが異常に重い時の対処法](https://zenn.dev/spectee/articles/unload-cpu-usage-exclude-files-from-searchindex)
 
+[総合開発環境(IDE)とは何か？初心者におすすめの4つのIDEを紹介 #VSCode - Qiita](https://qiita.com/EasyCoder/items/81cf7674235a7a19d69c)
+
 
 
 ## Vue.js

@@ -7280,8 +7280,6 @@
 
 [ディストリビューションとは｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典](https://wa3.i-3-i.info/word12473.html)
 
-[総合開発環境(IDE)とは何か？初心者におすすめの4つのIDEを紹介 #VSCode - Qiita](https://qiita.com/EasyCoder/items/81cf7674235a7a19d69c)
-
 [DNSとは｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典](https://wa3.i-3-i.info/word1287.html)
 
 [サブネットマスクとは｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典](https://wa3.i-3-i.info/word11975.html)

@@ -856,6 +856,8 @@
 
 [ヒトでもわかるWebブラウザ自作入門 #実装 - Qiita](https://qiita.com/uint256_t/items/0eaaec80963c00b32185)
 
+[Chromiumとは【用語集詳細】](https://www.sompocybersecurity.com/column/glossary/chromium)
+
 
 
 ## C

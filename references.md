@@ -1064,6 +1064,8 @@
 
 [ITアーキテクトとシステムエンジニア(SE)の違い【役割～スキル～仕事内容】 | コンサル転職＆ポストコンサル転職のAXIS Agent【公式】](https://www.axc.ne.jp/media/careertips/itasejob?date=202503260027)
 
+[ゆめみの1dayインターンに参加してきた(サーバーサイド) #設計 - Qiita](https://qiita.com/shaoba/items/08f6942f8694f1dd9599)
+
 
 
 ## Chrome

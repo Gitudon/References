@@ -1066,6 +1066,8 @@
 
 [ゆめみの1dayインターンに参加してきた(サーバーサイド) #設計 - Qiita](https://qiita.com/shaoba/items/08f6942f8694f1dd9599)
 
+[新卒がゆめみの実情をぶっちゃける 【入社エントリ】｜imaimai17468](https://note.com/imaimai17468/n/n4e86315e080d)
+
 
 
 ## Chrome

@@ -5130,6 +5130,8 @@
 
 [Pythonで指数関数・対数関数を計算（exp, log, log10, log2） | note.nkmk.me](https://note.nkmk.me/python-math-exp-log/)
 
+[Python 3.15をインストールしよう（Windows11 編） - Python学習チャンネル by PyQ](https://blog.pyq.jp/entry/python_install_261019_win)
+
 
 
 ## RaspberryPi

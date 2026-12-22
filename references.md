@@ -3940,6 +3940,10 @@
 
 [【Qiitaでも使える】テキストから図が生成できるMermaidについてのザックリ解説 #初心者向け - Qiita](https://qiita.com/b-mente/items/97a4296666faccd53a72)
 
+[MermaidでER図を書いてみました](https://zenn.dev/aldagram_tech/articles/a10166f763d30e)
+
+[マーメード#13 ER図 #mermaid - Qiita](https://qiita.com/hirokiwa/items/5dd3a3109a5e6ae8b251)
+
 
 
 ## Mathematics

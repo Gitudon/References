@@ -4396,6 +4396,8 @@
 
 [Ubuntu/aptコマンドの操作ログの在処と確認方法 - Linuxと過ごす](https://linux.just4fun.biz/?Ubuntu/apt%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E6%93%8D%E4%BD%9C%E3%83%AD%E3%82%B0%E3%81%AE%E5%9C%A8%E5%87%A6%E3%81%A8%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95)
 
+[aptで何を入れたっけ？ #Ubuntu - Qiita](https://qiita.com/umikazeken/items/cafe623862a643b7fa82)
+
 
 
 ## PC

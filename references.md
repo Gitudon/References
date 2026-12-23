@@ -5138,6 +5138,8 @@
 
 [Python 3.15をインストールしよう（Windows11 編） - Python学習チャンネル by PyQ](https://blog.pyq.jp/entry/python_install_261019_win)
 
+[Pythonの相対パスimportを理解する #Import - Qiita](https://qiita.com/u943425f/items/bd94a30b52c9296e942d)
+
 
 
 ## RaspberryPi

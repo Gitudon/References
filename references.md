@@ -2932,6 +2932,8 @@
 
 [GitHubのLabelについて](https://zenn.dev/posita33/articles/github_about_label)
 
+[Gitのリモートリポジトリに任意の日時のコミットを作りたい #Git - Qiita](https://qiita.com/hitomatagi/items/75dc2b49d2b34dd8f237)
+
 
 
 ## Go

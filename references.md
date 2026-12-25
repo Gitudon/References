@@ -1068,6 +1068,8 @@
 
 [新卒がゆめみの実情をぶっちゃける 【入社エントリ】｜imaimai17468](https://note.com/imaimai17468/n/n4e86315e080d)
 
+[4人のメンターと振り返る！Media Do Tech Internship2023 - Tech Do | メディアドゥの技術ブログ](https://techdo.hatenablog.com/entry/2023/12/25/070000)
+
 
 
 ## Chrome

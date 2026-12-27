@@ -3748,6 +3748,8 @@
 
 [【LaTeX】数式における上付き・下付き添え字のつけ方の基礎 | 数学の景色](https://mathlandscape.com/latex-subscript/)
 
+[【LaTeX】アクセント記号のコマンド22個+16個一覧 | 数学の景色](https://mathlandscape.com/latex-accent/)
+
 
 
 ## Lean

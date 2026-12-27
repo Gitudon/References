@@ -292,6 +292,8 @@
 
 [Gemini API の File API を試す｜npaka](https://note.com/npaka/n/nb396d7470ad3)
 
+[技術者倫理のないバイブコーダー増えすぎじゃないですか？？ #ポエム - Qiita](https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9)
+
 
 
 ## Algorithm

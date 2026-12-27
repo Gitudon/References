@@ -4502,6 +4502,8 @@
 
 [空のファイルやフォルダを新規作成する方法[PowerShell] : バヤシタ](https://bayashita.com/p/entry/show/37)
 
+[WindowsのPowerShellで環境変数の確認 #PowerShell - Qiita](https://qiita.com/zabu/items/85b01ec14e697cb2ff35)
+
 
 
 ## Protocol

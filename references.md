@@ -6558,6 +6558,8 @@
 
 [テスト（システム開発）って何をするの？ #初心者 - Qiita](https://qiita.com/Yuki_Ishikawa/items/493aa45449794caa335c)
 
+[Python のテスト入門 ― pytest の基礎を一通り押さえる #tech - Qiita](https://qiita.com/Akinori901/items/4b1d2c8bf3f07c758983)
+
 
 
 ## Tmux

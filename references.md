@@ -294,6 +294,8 @@
 
 [技術者倫理のないバイブコーダー増えすぎじゃないですか？？ #ポエム - Qiita](https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9)
 
+[生成AIの社内利用を仕組みで管理する-再学習防止の確認フローとGoogleフォームによる運用例 – 株式会社ルーター](https://rooter.jp/ml/ai-opt-out-management/)
+
 
 
 ## Algorithm

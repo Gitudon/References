@@ -2350,6 +2350,8 @@
 
 [docker-composeでサービス運用しているなら設定しておきたいログローテート #Docker - Qiita](https://qiita.com/harachan/items/fa306cc1e6b497e592c3)
 
+[Docker環境でseleniumを作動させる #Python - Qiita](https://qiita.com/Yt330110713/items/933209d60db958d93408)
+
 
 
 ## Documents

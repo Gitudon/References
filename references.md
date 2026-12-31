@@ -7366,6 +7366,8 @@
 
 [「サインイン」と「サインオン」の違い｜「分かりそう」で「分からない」でも「分かった」気になれるIT用語辞典](https://wa3.i-3-i.info/diff461invson.html)
 
+[ハルシネーション | 用語解説 | 野村総合研究所(NRI)](https://www.nri.com/jp/knowledge/glossary/hallucination.html)
+
 
 
 ## WSL

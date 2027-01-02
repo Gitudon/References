@@ -5158,6 +5158,10 @@
 
 [Pythonの相対パスimportを理解する #Import - Qiita](https://qiita.com/u943425f/items/bd94a30b52c9296e942d)
 
+[Pythonで2進数の1の数をカウント（int.bit_count） | note.nkmk.me](https://note.nkmk.me/python-int-bit-count/)
+
+[Python ビット演算によるローテートシフト - Engineering Note](https://engineeringnote.hateblo.jp/entry/python/rotate_shift)
+
 
 
 ## RaspberryPi

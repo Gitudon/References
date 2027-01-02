@@ -7368,6 +7368,8 @@
 
 [ハルシネーション | 用語解説 | 野村総合研究所(NRI)](https://www.nri.com/jp/knowledge/glossary/hallucination.html)
 
+[HARファイル（HTTPアーカイブ）とは - IT用語辞典 e-Words](https://e-words.jp/w/HAR%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB.html)
+
 
 
 ## WSL
